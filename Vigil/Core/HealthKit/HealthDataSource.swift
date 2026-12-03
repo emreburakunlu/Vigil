@@ -1,7 +1,7 @@
 import Foundation
 
-// CONTRACT — the read-only gateway to Apple Health. Owned by the orchestrator; implemented by
-// `LiveHealthDataSource` (HealthKit agent) and `MockHealthDataSource` (mock-data agent).
+// The read-only gateway to Apple Health, implemented by `LiveHealthDataSource` and
+// `MockHealthDataSource`.
 //
 // Rules:
 //  - All methods are `async` and run off the main actor (the protocol is nonisolated).
@@ -12,7 +12,7 @@ import Foundation
 
 /// Errors thrown by a `HealthDataSource`.
 enum HealthDataError: Error, Equatable, Sendable {
-    /// The method is not implemented yet (Phase 0 stubs).
+    /// The method is not implemented by this data source.
     case notImplemented
     /// HealthKit is not available on this device.
     case healthDataUnavailable

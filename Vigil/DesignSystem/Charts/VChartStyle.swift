@@ -3,7 +3,7 @@ import SwiftUI
 
 // MARK: - Swift Charts style helpers
 //
-// Owner: design-system agent. Gridlines `vChartGrid`, dashed baselines `vChartBaseline`, axis labels
+// Gridlines `vChartGrid`, dashed baselines `vChartBaseline`, axis labels
 // 11–12 pt `vInkSecondary`. Charts should always expose an `accessibilityLabel`/`accessibilityValue` summary.
 
 extension View {

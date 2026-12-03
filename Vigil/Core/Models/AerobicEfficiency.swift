@@ -1,7 +1,7 @@
 import Foundation
 
 // Output of `ScoreEngine.aerobicEfficiency(runs:endingOn:weeks:)` — "pace at similar heart rate"
-// on Progress → Running. Additive contract type (engine agent, Phase 1).
+// on Progress → Running.
 
 /// Average heart-rate-normalised pace of the runs in one 7-day bucket.
 struct AerobicEfficiencyPoint: Hashable, Codable, Sendable, Identifiable {

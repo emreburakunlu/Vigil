@@ -41,7 +41,7 @@ enum PersistenceController {
         do {
             return try makeContainer(storage)
         } catch {
-            print("Vigil: failed to open store \(storage): \(error). Falling back to in-memory store.")
+            VigilLog.app.error("failed to open store \(String(describing: storage), privacy: .public): \(error, privacy: .public). Falling back to in-memory store.")
             do {
                 return try makeContainer(.inMemory)
             } catch {

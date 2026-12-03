@@ -1,6 +1,6 @@
 import Foundation
 
-/// Default `ScoreEngine`. Owner: engine agent.
+/// Default `ScoreEngine`.
 ///
 /// Every algorithm is pure, deterministic and documented next to its implementation so the
 /// "How it's calculated" copy in the app can quote it:

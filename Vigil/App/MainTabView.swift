@@ -2,7 +2,7 @@ import SwiftUI
 
 /// The five root tabs, each with its own NavigationStack bound to `AppRouter`.
 ///
-/// The system tab bar is hidden and replaced by `VTabBar` (floating pill, design-system agent). Native
+/// The system tab bar is hidden and replaced by `VTabBar` (floating pill). Native
 /// `TabView` still hosts the pages so each tab keeps its state. The bar hides while a detail screen is
 /// pushed (the design shows it on tab roots only). While the Sleep tab is selected the whole window is
 /// forced to the dark colour scheme so system chrome matches the night palette.

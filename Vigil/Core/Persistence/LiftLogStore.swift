@@ -112,7 +112,7 @@ final class LiftLogStore {
             try context.delete(model: LiftSessionRecord.self)
             try context.save()
         } catch {
-            print("Vigil: failed to delete lift sessions: \(error)")
+            VigilLog.app.error("failed to delete lift sessions: \(error, privacy: .public)")
         }
     }
 
@@ -131,7 +131,7 @@ final class LiftLogStore {
         do {
             records = try context.fetch(FetchDescriptor<LiftSessionRecord>(sortBy: [SortDescriptor(\.start, order: .reverse)]))
         } catch {
-            print("Vigil: failed to load lift sessions: \(error)")
+            VigilLog.app.error("failed to load lift sessions: \(error, privacy: .public)")
             return
         }
         let decoder = JSONDecoder()
@@ -173,7 +173,7 @@ final class LiftLogStore {
         do {
             try context.save()
         } catch {
-            print("Vigil: failed to save lift sessions: \(error)")
+            VigilLog.app.error("failed to save lift sessions: \(error, privacy: .public)")
         }
     }
 }

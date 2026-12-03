@@ -1,7 +1,6 @@
 import Foundation
 
-// CONTRACT — the pure score engine API. Owner of the implementation: engine agent.
-// Changing these signatures requires orchestrator approval (screen agents depend on them).
+// The pure score engine API. Screens depend on these signatures, so change them with care.
 //
 // Rules: deterministic and side-effect free. No HealthKit, no SwiftData, no `Date.now`
 // (time comes in through inputs), no randomness. Everything is Sendable and nonisolated so

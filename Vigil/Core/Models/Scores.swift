@@ -1,7 +1,7 @@
 import Foundation
 
-// Output types of the score engine (`ScoreEngine`). These are the CONTRACT between the engine
-// agent and the screen agents: change only with orchestrator approval, add fields as optionals.
+// Output types of the score engine (`ScoreEngine`). Screens depend on them, so add
+// new fields as optionals.
 
 // MARK: - Baselines
 

@@ -2,7 +2,7 @@ import SwiftUI
 
 // MARK: - Spacing, radii, sizes
 //
-// Owner: design-system agent. Values measured from Design/*.dc.html (390 pt wide boards).
+// Values measured from Design/*.dc.html (390 pt wide boards).
 // Feature code must use these instead of magic numbers for padding, spacing and corner radii.
 
 /// Spacing scale (points).

@@ -1,7 +1,7 @@
 import Foundation
 
 /// Finds the fastest contiguous segment of a given distance inside a run's distance timeline.
-/// Pure, O(n) per target distance. Owner: engine agent.
+/// Pure, O(n) per target distance.
 enum BestEffortFinder {
     /// Distance increments implying a faster speed than this are treated as GPS spikes and capped (m/s).
     static let maximumSpeed = 10.0

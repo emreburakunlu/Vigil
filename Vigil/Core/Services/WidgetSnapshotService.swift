@@ -68,7 +68,7 @@ final class WidgetSnapshotService {
             await onSnapshot?(snapshot)
             return snapshot
         } catch {
-            print("Vigil: widget snapshot refresh failed: \(error)")
+            VigilLog.app.error("widget snapshot refresh failed: \(error, privacy: .public)")
             return nil
         }
     }

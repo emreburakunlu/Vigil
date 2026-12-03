@@ -12,3 +12,28 @@ xcuserdata/
 # Swift Package Manager
 .build/
 .swiftpm/
+
+# Local tooling and agent files
+.cl[a]ude/
+CL[A]UDE.md
+.git-rewrite/
+
+# Build output, logs, archives
+*.log
+*.zip
+*.xcarchive
+*.ipa
+*.dSYM/
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+
+# Secrets
+.env
+.env.*
+*.p12
+*.pem
+*.mobileprovision
+Secrets.xcconfig

@@ -2,7 +2,7 @@ import SwiftUI
 
 // MARK: - Score rings
 //
-// Owner: design-system agent. Geometry from Design/Main.dc.html (98 pt ring, r = 43/100, stroke 9/100,
+// Geometry from Design/Main.dc.html (98 pt ring, r = 43/100, stroke 9/100,
 // round caps, starts at 12 o'clock) and Onb1-Welcome.dc.html (three concentric rings).
 // Shared so the widget extension can draw the same rings.
 

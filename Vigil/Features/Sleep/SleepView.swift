@@ -1,7 +1,6 @@
 import SwiftUI
 
 /// Tab 2 · Sleep (night palette). Shows the no-sleep state when the selected night is missing.
-/// Owner: Sleep agent.
 struct SleepView: View {
     @Environment(AppContainer.self) private var container
     @Environment(SettingsStore.self) private var settingsStore

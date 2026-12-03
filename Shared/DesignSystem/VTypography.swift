@@ -2,7 +2,7 @@ import SwiftUI
 
 // MARK: - Typography roles
 //
-// Owner: design-system agent. Sizes/weights measured from Design/*.dc.html.
+// Sizes/weights measured from Design/*.dc.html.
 // Headings use "Bricolage Grotesque", body uses "Figtree" (both SIL OFL, bundled from
 // Shared/Resources/Fonts and registered via UIAppFonts). If the font files are missing,
 // `Font.custom` silently falls back to the system font, so builds never fail.

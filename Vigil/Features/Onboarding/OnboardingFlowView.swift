@@ -1,7 +1,6 @@
 import SwiftUI
 
 /// First-launch flow. Finishing sets `settings.onboarding.completed`, which swaps RootView to tabs.
-/// Owner: onboarding agent.
 ///
 /// Welcome ×3 → Health access (→ denied state) → About you → Goals → History import. Back buttons and
 /// the edge-swipe both pop the navigation stack.

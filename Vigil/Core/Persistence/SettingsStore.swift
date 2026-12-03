@@ -63,7 +63,7 @@ final class SettingsStore {
         do {
             try context.save()
         } catch {
-            print("Vigil: failed to save settings: \(error)")
+            VigilLog.app.error("failed to save settings: \(error, privacy: .public)")
         }
     }
 }

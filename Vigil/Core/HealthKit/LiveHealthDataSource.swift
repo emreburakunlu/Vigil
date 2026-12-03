@@ -4,7 +4,7 @@ import HealthKit
 import Synchronization
 import UIKit
 
-/// HealthKit-backed `HealthDataSource`. Owner: HealthKit agent. Read-only: nothing is ever written to Health.
+/// HealthKit-backed `HealthDataSource`. Read-only: nothing is ever written to Health.
 ///
 /// Behaviour notes:
 ///  - **Authorization.** HealthKit never reveals whether *read* access was denied.

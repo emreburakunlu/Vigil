@@ -1,7 +1,7 @@
 import Foundation
 import UIKit
 
-/// First-launch 90-day import and incremental refreshes. Owner: orchestrator.
+/// First-launch 90-day import and incremental refreshes.
 ///
 /// Fetches raw data once, builds `DailySummary` for every day through `VigilRepository.buildSummaries`
 /// (the same path single-day reads use), writes the cache, refreshes the widget snapshot and records

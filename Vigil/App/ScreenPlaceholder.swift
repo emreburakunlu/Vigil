@@ -1,7 +1,6 @@
 import SwiftUI
 
-// TEMPORARY scaffolding used by Phase 0 placeholder screens. Screen agents replace their
-// placeholder bodies; delete this file once no screen uses it.
+// Plain list-style scaffolding for the developer state gallery.
 
 /// A titled placeholder screen built only from design tokens.
 struct ScreenPlaceholder<Content: View>: View {

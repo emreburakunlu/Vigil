@@ -25,7 +25,6 @@ extension AppearanceMode {
 ///
 /// Sets `overrideUserInterfaceStyle` on every window of the app (so UIKit-backed views, sheets
 /// and the dynamic `VColor` tokens follow it) and `preferredColorScheme` for SwiftUI.
-/// Owner: design-system agent.
 struct AppearanceModifier: ViewModifier {
     let mode: AppearanceMode
 

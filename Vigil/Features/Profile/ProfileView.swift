@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Tab 5 · Profile & settings. Owner: Profile agent. Every setting reads and writes through `SettingsStore`.
+/// Tab 5 · Profile & settings. Every setting reads and writes through `SettingsStore`.
 struct ProfileView: View {
     @Environment(AppContainer.self) private var container
     @Environment(SettingsStore.self) private var settingsStore

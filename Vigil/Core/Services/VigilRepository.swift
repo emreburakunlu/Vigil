@@ -1,7 +1,7 @@
 import Foundation
 
 /// The one API screens use to get data. Combines the `HealthDataSource`, the `ScoreEngine` and
-/// the `DailySummaryStore` cache. Owner: orchestrator (screen agents request additions).
+/// the `DailySummaryStore` cache.
 ///
 /// Usage from a view model:
 /// ```swift
@@ -216,7 +216,7 @@ final class VigilRepository {
             try summaries.upsert(built)
             freshBuilds.formUnion(built.map(\.day))
         } catch {
-            print("Vigil: failed to cache summaries: \(error)")
+            VigilLog.app.error("failed to cache summaries: \(error, privacy: .public)")
         }
         return built
     }

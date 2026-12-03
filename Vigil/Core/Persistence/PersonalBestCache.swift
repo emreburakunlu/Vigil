@@ -79,7 +79,7 @@ final class PersonalBestCache {
         do {
             try JSONEncoder().encode(file).write(to: fileURL, options: [.atomic, .completeFileProtectionUntilFirstUserAuthentication])
         } catch {
-            print("Vigil: failed to save personal bests: \(error)")
+            VigilLog.app.error("failed to save personal bests: \(error, privacy: .public)")
         }
     }
 }

@@ -1,7 +1,6 @@
 import SwiftUI
 
-/// Maps an `AppRoute` to its screen. The initializers used here are the CONTRACT between the
-/// orchestrator and screen agents: keep them stable (`RecoveryDetailView(day:)`, …).
+/// Maps an `AppRoute` to its screen.
 struct RouteDestinationView: View {
     let route: AppRoute
 

@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// Tab 4 · Progress with Running / Lifting / Body (`AppRouter.progressSegment`).
-/// Named `ProgressTabView` to avoid clashing with SwiftUI's `ProgressView`. Owner: Progress agent.
+/// Named `ProgressTabView` to avoid clashing with SwiftUI's `ProgressView`.
 struct ProgressTabView: View {
     @Environment(AppRouter.self) private var router
     @Environment(AppContainer.self) private var container

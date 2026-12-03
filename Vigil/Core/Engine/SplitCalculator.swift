@@ -1,7 +1,7 @@
 import Foundation
 
 /// Computes per-km / per-mile splits from a run's cumulative distance (preferred) or GPS route.
-/// Pure and deterministic. Owner: engine agent.
+/// Pure and deterministic.
 enum SplitCalculator {
     /// Final partial splits shorter than this are dropped (metres).
     static let minimumPartialSplitMeters = 10.0

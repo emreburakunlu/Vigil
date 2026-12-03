@@ -3,7 +3,7 @@ import UIKit
 
 // MARK: - Semantic colour tokens
 //
-// Owner: design-system agent. Light values come from Design/*.dc.html; dark values are the
+// Light values come from Design/*.dc.html; dark values are the
 // designed dark palette (near-black with a faint violet tint, cards elevated one step, accents
 // lightened to keep >= 4.5:1 text contrast on their surfaces — verified with a WCAG script).
 //

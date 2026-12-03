@@ -2,7 +2,7 @@ import SwiftUI
 
 // MARK: - Motion tokens
 //
-// Owner: design-system agent. Curves/durations taken from the `@keyframes` in Design/*.dc.html.
+// Curves/durations taken from the `@keyframes` in Design/*.dc.html.
 // Every animation below is skipped when `accessibilityReduceMotion` is on.
 
 enum VMotion {

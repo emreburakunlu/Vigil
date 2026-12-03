@@ -1,7 +1,6 @@
 import SwiftUI
 
 /// Tab 1 · Today. Also renders the partial-data state when `overview.completeness` is `.partial`.
-/// Owner: Today agent.
 struct TodayView: View {
     @Environment(AppContainer.self) private var container
     @Environment(SettingsStore.self) private var settingsStore

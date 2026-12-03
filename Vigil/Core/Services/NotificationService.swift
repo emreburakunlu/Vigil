@@ -245,7 +245,7 @@ final class NotificationService {
         do {
             try await scheduler.add(UNNotificationRequest(identifier: item.identifier, content: content, trigger: trigger))
         } catch {
-            print("Vigil: failed to schedule \(item.identifier): \(error)")
+            VigilLog.app.error("failed to schedule \(item.identifier, privacy: .public): \(error, privacy: .public)")
         }
     }
 }

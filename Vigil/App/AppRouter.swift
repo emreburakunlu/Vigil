@@ -20,7 +20,7 @@ enum AppTab: String, CaseIterable, Hashable, Sendable {
         }
     }
 
-    /// SF Symbol for the tab item (the design-system agent may swap for custom glyphs).
+    /// SF Symbol for the tab item.
     var systemImage: String {
         switch self {
         case .today: "gauge.with.needle"
